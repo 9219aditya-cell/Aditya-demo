@@ -1,4 +1,4 @@
 # Aditya-demo
 this is my first Repository
 <br>
-author - aditya kumar
+author - aditya kumar (kumar)
